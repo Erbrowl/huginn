@@ -5,10 +5,10 @@
   "plugins": [
     {
       "name": "huginn",
-      "description": "Interview the user before building",
+      "description": "Interview the user before building, record decisions",
       "source": "./skills",
       "strict": false,
-      "skills": ["./grilling"]
+      "skills": ["./grilling", "./decision"]
     }
   ]
 }

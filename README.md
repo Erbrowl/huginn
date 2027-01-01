@@ -7,6 +7,7 @@ A small set of working rules and thinking skills for coding agents. Huginn is Od
 | `AGENTS.md` | Working rules: how to answer, build, act, commit |
 | `REVIEW.md` | What a code review reports and skips |
 | `skills/grilling` | Interview before building, until the unit of work is written |
+| `skills/decision` | Record a decision and its reason |
 
 ## Skills
 

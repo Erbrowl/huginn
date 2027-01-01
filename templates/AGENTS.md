@@ -34,3 +34,6 @@ A repository's own rules win over this file, except over "Acting".
 **Commits and merges**
 - Never credit the agent: no `Co-Authored-By`, no "Generated with".
 - In a team repository, open the pull request and stop: people review and merge it.
+
+**Personal** (wins over the rules above)
+<!-- Add your own here: language, role, tools, machine. -->

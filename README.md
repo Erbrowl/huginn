@@ -1,0 +1,37 @@
+# huginn
+
+A small set of working rules and thinking skills for coding agents. Huginn is Odin's raven of thought.
+
+| File | Purpose |
+|---|---|
+| `AGENTS.md` | Working rules: how to answer, build, act, commit |
+| `REVIEW.md` | What a code review reports and skips |
+| `skills/grilling` | Interview before building, until the unit of work is written |
+
+## Skills
+
+| Tool | Install |
+|---|---|
+| Claude app | Settings > Plugins: add the marketplace `Erbrowl/huginn`, then install the plugin `huginn` |
+| Claude Code | `claude plugin marketplace add Erbrowl/huginn`, then `claude plugin install huginn@huginn` |
+| opencode | `gh skill install Erbrowl/huginn --all --agent opencode --scope user` |
+| GitHub Copilot | `gh skill install Erbrowl/huginn --all --agent github-copilot --scope user` |
+
+`gh skill` is a preview command of the GitHub CLI. Without it, copy the folders of `skills/` into `~/.agents/skills/`.
+
+## Rules
+
+No installer carries the rules. Copy the text of `AGENTS.md` into one of these files, and adapt it:
+
+| Scope | File |
+|---|---|
+| One repository | `AGENTS.md`, plus a `CLAUDE.md` that contains `@AGENTS.md` |
+| Claude Code, everywhere | `~/.claude/CLAUDE.md` |
+| opencode, everywhere | `~/.config/opencode/AGENTS.md` |
+| Copilot CLI, everywhere | `~/.copilot/copilot-instructions.md` |
+
+Copy `REVIEW.md` to the root of a repository. Claude's code review reads it on its own; ask other tools to follow it.
+
+## License
+
+MIT. `skills/grilling` is adapted from [mattpocock/skills](https://github.com/mattpocock/skills), also MIT.

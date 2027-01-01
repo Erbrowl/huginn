@@ -1,0 +1,14 @@
+{
+  "name": "huginn",
+  "description": "Thinking skills for coding agents",
+  "owner": { "name": "Erbrowl" },
+  "plugins": [
+    {
+      "name": "huginn",
+      "description": "Interview the user before building",
+      "source": "./skills",
+      "strict": false,
+      "skills": ["./grilling"]
+    }
+  ]
+}

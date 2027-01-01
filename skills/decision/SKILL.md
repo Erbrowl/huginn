@@ -15,7 +15,7 @@ Look for an existing register first (`docs/decisions.md`, `docs/adr/`, `doc/adr/
 1. Would someone undo this choice without the line? If not, record nothing.
 2. Add one line, 300 characters at most, under the `## <zone>` heading of what it constrains, sorted by name:
 
-   `<name> <zone>: <decision, present tense>, because <reason> (#<PR>)`
+   `- <name> <zone>: <decision, present tense>, because <reason> (#<PR>)`
 
    - Name: two to five hyphenated words that state the choice. Unique and permanent, code cites it.
    - Reason: what doing otherwise would lose. Never invent it, ask.
@@ -30,11 +30,11 @@ A new file starts with:
 ```
 # Decisions
 
-In force only, one line each, by zone then name: `<name> <zone>: <decision>, because <reason> (#<PR>)`.
+In force only, one line each, by zone then name: `- <name> <zone>: <decision>, because <reason> (#<PR>)`.
 ```
 
 ## Example
 
-> data-in-sqlite storage: data lives in `data/app.db` (SQLite), because a 40 MB JSON file was rewritten on every insert; we lose readable diffs in git (#41)
+> - data-in-sqlite storage: data lives in `data/app.db` (SQLite), because a 40 MB JSON file was rewritten on every insert; we lose readable diffs in git (#41)
 
 Not `storage storage: we lean towards a database, the best choice`: it names the subject, settles nothing and gives no reason.

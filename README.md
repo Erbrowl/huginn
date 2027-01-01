@@ -4,8 +4,8 @@ A small set of working rules and thinking skills for coding agents. Huginn is Od
 
 | File | Purpose |
 |---|---|
-| `AGENTS.md` | Working rules: how to answer, build, act, commit |
-| `REVIEW.md` | What a code review reports and skips |
+| `templates/AGENTS.md` | Working rules to copy: how to answer, build, act, commit |
+| `templates/REVIEW.md` | Review rules to copy: what to report, what to skip |
 | `skills/grilling` | Interview before building, until the unit of work is written |
 | `skills/decision` | Record a decision and its reason |
 
@@ -22,7 +22,7 @@ A small set of working rules and thinking skills for coding agents. Huginn is Od
 
 ## Rules
 
-No installer carries the rules. Copy the text of `AGENTS.md` into one of these files, and adapt it:
+No installer carries the rules. Copy the text of `templates/AGENTS.md` into one of these files, and adapt it:
 
 | Scope | File |
 |---|---|
@@ -31,7 +31,7 @@ No installer carries the rules. Copy the text of `AGENTS.md` into one of these f
 | opencode, everywhere | `~/.config/opencode/AGENTS.md` |
 | Copilot CLI, everywhere | `~/.copilot/copilot-instructions.md` |
 
-Copy `REVIEW.md` to the root of a repository. Claude's code review reads it on its own; ask other tools to follow it.
+Copy `templates/REVIEW.md` to the root of a repository. Claude's code review reads it on its own; ask other tools to follow it.
 
 ## License
 

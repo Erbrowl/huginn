@@ -35,7 +35,7 @@ Too big for one session: split it into ordered units, each useful alone. A decis
 
 Show it in full at the end of a message and ask there, not with a card, whether it is right. Correct and ask again until it is. Change nothing before that, even if they said "go" earlier.
 
-Then offer to save it where the project tracks its work: name the place and say if others can read it. Start the work only if they asked for it.
+Then offer to save it where the project tracks its work: name the place and say if others can read it. End each saved unit with `Agreed: <YYYY-MM-DD>`. Start the work only if they asked for it.
 
 ---
 

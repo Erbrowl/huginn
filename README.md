@@ -1,10 +1,10 @@
 ![huginn: a raven on a branch, holding a lantern in front of the moon](assets/banner.svg)
 
-**Your agent asks before it builds, and writes down why.**
+**Good habits for coding agents.**
 
-Working rules and thinking skills for coding agents. Huginn is Odin's raven of thought.
+Ask before building. Keep it simple. Check the work. Write down why.
 
-[Install the skills](#install-the-skills) · [Copy the rules](#copy-the-rules)
+[Skills to install](#install-the-skills) and [rules to copy](#copy-the-rules), for Claude Code, opencode and GitHub Copilot.
 
 ## What it looks like
 

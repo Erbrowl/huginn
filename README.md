@@ -25,6 +25,8 @@ The `decision` skill records that choice with its reason, in `docs/decisions.md`
 
 > - keep-both-versions sync: two offline edits of a note are both kept and the user picks, because last-edit-wins would silently drop text (#12)
 
+The `incident` skill follows a problem that did real harm: a short note in `docs/incidents/`, shipped with the check, test or rule that prevents the next one.
+
 ## Install the skills
 
 **Claude Code**

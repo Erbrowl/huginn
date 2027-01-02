@@ -1,4 +1,4 @@
-![huginn: a raven at the end of the chosen path of a decision tree](assets/banner.svg)
+![huginn: a raven on a branch, holding a lantern in front of the moon](assets/banner.svg)
 
 **Your agent asks before it builds, and writes down why.**
 
@@ -72,4 +72,4 @@ Copy `templates/REVIEW.md` to the root of a repository. Claude's code review rea
 
 ## License
 
-MIT. `skills/grilling` is adapted from [mattpocock/skills](https://github.com/mattpocock/skills), also MIT.
+MIT. `skills/grilling` is adapted from [mattpocock/skills](https://github.com/mattpocock/skills), also MIT. The raven in the banner is adapted from a [PhyloPic silhouette](https://www.phylopic.org/images/d5ff5181-ce9a-4b3e-93a9-12d90cc91d73), CC0.

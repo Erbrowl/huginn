@@ -1,10 +1,8 @@
 ![huginn: a raven on a branch, holding a lantern in front of the moon](assets/banner.svg)
 
-**Good habits for coding agents.**
+**Light the way for your coding agents.**
 
-Ask before building. Keep it simple. Check the work. Write down why.
-
-[Skills to install](#install-the-skills) and [rules to copy](#copy-the-rules), for Claude Code, opencode and GitHub Copilot.
+A method for quality work, from idea to merge: frame the work, build it simply, have it reviewed, keep the reasons. Each piece is a [skill to install](#install-the-skills) or a [rule to copy](#copy-the-rules).
 
 ## What it looks like
 

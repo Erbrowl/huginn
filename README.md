@@ -1,28 +1,65 @@
-# huginn
+![huginn: a raven at the end of the chosen path of a decision tree](assets/banner.svg)
 
-A small set of working rules and thinking skills for coding agents. Huginn is Odin's raven of thought.
+**Your agent asks before it builds, and writes down why.**
 
-| File | Purpose |
-|---|---|
-| `templates/AGENTS.md` | Working rules to copy: how to answer, build, act, commit |
-| `templates/REVIEW.md` | Review rules to copy: what to report, what to skip |
-| `skills/grilling` | Interview before building, until the unit of work is written |
-| `skills/decision` | Record a decision and its reason |
+Working rules and thinking skills for coding agents. Huginn is Odin's raven of thought.
 
-## Skills
+[Install the skills](#install-the-skills) · [Copy the rules](#copy-the-rules)
 
-| Tool | Install |
-|---|---|
-| Claude app | Settings > Plugins: add the marketplace `Erbrowl/huginn`, then install the plugin `huginn` |
-| Claude Code | `claude plugin marketplace add Erbrowl/huginn`, then `claude plugin install huginn@huginn` |
-| opencode | `gh skill install Erbrowl/huginn --all --agent opencode --scope user` |
-| GitHub Copilot | `gh skill install Erbrowl/huginn --all --agent github-copilot --scope user` |
+## What it looks like
 
-`gh skill` is a preview command of the GitHub CLI. Without it, copy the folders of `skills/` into `~/.agents/skills/`.
+The `grilling` skill starts when you say "grill me", or before choices that are costly to undo. An invented exchange:
 
-## Rules
+> **You:** grill me, I want our notes app to work offline
+>
+> **Agent:** 1. Two devices edit the same note offline. Which version wins?
+>
+> - a. Keep both (recommended): nothing is lost, one more screen to build
+> - b. The last edit: nothing to build, but one text silently disappears
+>
+> **You:** 1 a
 
-No installer carries the rules. Copy the text of `templates/AGENTS.md` into one of these files, and adapt it:
+Once every costly choice is settled, the agent writes the problem, the result, the scope and what "done" means. It changes nothing until you confirm.
+
+The `decision` skill records that choice with its reason, in `docs/decisions.md` or the register your repository already has:
+
+> - keep-both-versions sync: two offline edits of a note are both kept and the user picks, because last-edit-wins would silently drop text (#12)
+
+## Install the skills
+
+**Claude Code**
+
+```sh
+claude plugin marketplace add Erbrowl/huginn
+claude plugin install huginn@huginn
+```
+
+**Claude app**
+
+Settings > Plugins: add the marketplace `Erbrowl/huginn`, then install the plugin `huginn`.
+
+**opencode**
+
+```sh
+gh skill install Erbrowl/huginn --all --agent opencode --scope user
+```
+
+**GitHub Copilot**
+
+```sh
+gh skill install Erbrowl/huginn --all --agent github-copilot --scope user
+```
+
+`gh skill` is a preview command of the GitHub CLI. Without it, copy the folders of [`skills/`](skills) into `~/.agents/skills/`.
+
+## Copy the rules
+
+No installer carries the rules. They are two short files to copy and adapt:
+
+- [`templates/AGENTS.md`](templates/AGENTS.md): how to answer, build, act and commit
+- [`templates/REVIEW.md`](templates/REVIEW.md): what a review reports and what it skips
+
+Copy the text of `templates/AGENTS.md` into one of these files:
 
 | Scope | File |
 |---|---|

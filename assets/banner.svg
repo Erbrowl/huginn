@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title">
+  <title id="title">huginn: a raven perched at the end of the chosen path of a decision tree</title>
+  <rect width="1200" height="420" rx="20" fill="#12343b"/>
+
+  <!-- moon -->
+  <circle cx="948" cy="200" r="186" fill="#183f47"/>
+  <circle cx="948" cy="200" r="164" fill="#ebe4d0"/>
+
+  <!-- wordmark -->
+  <g transform="translate(91 66)" fill="none" stroke="#ebe4d0" stroke-width="22">
+    <path d="M0 0V161M0 84L24 60H46L70 84V161"/>
+    <path d="M112 49V126L136 150H182M182 49V161"/>
+    <path d="M305 60H248L224 84V126L248 150H294M294 60V180L272 202H232"/>
+    <path d="M336 49V161M336 8V30"/>
+    <path d="M378 49V161M378 84L402 60H424L448 84V161"/>
+    <path d="M490 49V161M490 84L514 60H536L560 84V161"/>
+  </g>
+
+  <!-- paths not taken -->
+  <g fill="#12343b" stroke="#5a8a90" stroke-width="6">
+    <path fill="none" d="M230 346L266 310H318M410 346L446 382H530M600 346L636 310H690"/>
+    <circle cx="328" cy="310" r="10"/>
+    <circle cx="540" cy="382" r="10"/>
+    <circle cx="700" cy="310" r="10"/>
+  </g>
+
+  <!-- raven: tail behind the branch, feet on it -->
+  <g transform="translate(764 30) scale(.96)">
+    <path fill="#0b1719" d="M32 118L42 99L68 84L97 78L115 62L145 53L174 65L202 104L248 150L302 226L350 300L396 372L374 376L352 352L344 368L316 330L262 297L205 289L156 252L125 205L117 178L103 170L111 157L99 147L107 134L92 125L60 121L41 130Z"/>
+    <path fill="#1b3a42" d="M174 65L202 104L248 150L234 170L187 138L162 98Z"/>
+    <path fill="#16303a" d="M117 178L125 205L156 252L205 289L182 238L152 192Z"/>
+    <!-- wing, from the shoulder down to the long feathers -->
+    <path fill="#2f5f69" d="M187 138L234 170L248 150L302 226L262 214L214 186Z"/>
+    <path fill="#28525b" d="M187 138L214 186L262 214L302 226L328 266L272 250L216 222Z"/>
+    <path fill="#21464f" d="M187 138L216 222L272 250L328 266L350 300L282 282L216 250Z"/>
+    <path fill="#21464f" d="M322 322L350 300L396 372L374 376Z"/>
+    <path fill="none" stroke="#4a7982" stroke-width="3" d="M44 111L72 104L102 106"/>
+    <circle cx="125" cy="88" r="8" fill="#f0643c"/>
+    <circle cx="122" cy="85" r="2.5" fill="#ebe4d0"/>
+  </g>
+
+  <!-- path taken -->
+  <path fill="#f0643c" d="M80 341H1040L1052 346L1040 351H80Z"/>
+  <g fill="#f0643c">
+    <circle cx="230" cy="346" r="13"/>
+    <circle cx="410" cy="346" r="13"/>
+    <circle cx="600" cy="346" r="13"/>
+  </g>
+  <g fill="none" stroke="#0b1719" stroke-width="8">
+    <path d="M963 300L956 339M1004 306L1000 339"/>
+    <path stroke-width="7" d="M968 352L964 339H943L938 352M1013 352L1009 339H988L983 352"/>
+  </g>
+</svg>

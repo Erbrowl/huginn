@@ -43,6 +43,6 @@ Measure the impact or write "unknown", and mark a guess as one. No secret, no pe
 
 > Impact: every visitor, 2 days, noticed by chance in the logs.
 >
-> `GET /ships` answered 500, `column "hold_y" does not exist`.
+> `GET /orders` answered 500, `column "total" does not exist`.
 
 Not "there was a permission error somewhere, it was probably systemd": nothing to search for, and a guess passed off as the cause.

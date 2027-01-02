@@ -17,11 +17,11 @@ Look for an existing register first (`docs/decisions.md`, `docs/adr/`, `doc/adr/
 
    `- <name> <zone>: <decision, present tense>, because <reason> (#<PR>)`
 
-   - Name: two to five hyphenated words that state the choice. Unique and permanent, code cites it.
+   - Name: two to five hyphenated words, lowercase without accents, that state the choice. Unique and permanent, code cites it.
    - Reason: what doing otherwise would lose. Never invent it, ask.
    - Write for someone who joined today: real objects, no project jargon.
    - No pull request yet: leave the reference out, add it once opened.
-3. Hard to undo, surprising and a real trade-off, all three: add an ADR (a one-page record of a decision), `docs/adr/<name>.md`, 2,000 characters at most, with Context, Decision, Rejected, Reopen if. Cite it in the line: `(#<PR>, adr/<name>.md)`.
+3. Hard to undo, surprising and a real trade-off, all three: add an ADR (a one-page record of a decision), `docs/adr/<name>.md`, 2,000 characters at most, with the headings Context, Decision, Rejected, Reopen if (in French: Contexte, Décision, Écarté, À rouvrir si). Cite it in the line: `(#<PR>, adr/<name>.md)`.
 4. The code departs from a line: ask which one is right. Same choice, new terms: rewrite the line. Replaced: delete the line and its ADR, and fix what cites them. Git keeps the history.
 5. Commit it with the code it explains.
 

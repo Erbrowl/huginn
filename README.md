@@ -1,10 +1,8 @@
 ![huginn: a raven on a branch, holding a lantern in front of the moon](assets/banner.svg)
 
-**Your agent asks before it builds, and writes down why.**
+**Light the way for your coding agents.**
 
-Working rules and thinking skills for coding agents. Huginn is Odin's raven of thought.
-
-[Install the skills](#install-the-skills) · [Copy the rules](#copy-the-rules)
+A method for quality work, from idea to merge: frame the work, build it simply, have it reviewed, keep the reasons. Each piece is a [skill to install](#install-the-skills) or a [rule to copy](#copy-the-rules).
 
 ## What it looks like
 
